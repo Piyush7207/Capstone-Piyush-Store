@@ -1,0 +1,1 @@
+Product and editorial photos are loaded from Unsplash image URLs in index.html. An internet connection is required to display them. To make the project fully offline, download appropriately licensed image files into this folder and update the image src paths.
